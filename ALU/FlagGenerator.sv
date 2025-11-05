@@ -1,0 +1,1 @@
+//Checks conditions and gives signal for flags 

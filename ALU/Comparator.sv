@@ -1,0 +1,1 @@
+//Comparator module to do bitwise, byte, halfword, word comparison
